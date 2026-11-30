@@ -27,7 +27,7 @@ public class Student {
     
         double avg = average ();
         
-        if (avg >= 80) {
+        if (avg >= 85) {        // Changed 80 -> 85 (feature-grading branch)
             return "A";
         }
         
