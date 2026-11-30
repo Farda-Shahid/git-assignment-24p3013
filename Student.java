@@ -27,7 +27,7 @@ public class Student {
     
         double avg = average ();
         
-        if (avg >= 80) {
+        if (avg >= 90) {        // Changed 80 -> 90 (main branch)
             return "A";
         }
         
